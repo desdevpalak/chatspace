@@ -19,3 +19,10 @@ My first full-stack AI chatbot project, built while learning frontend and backen
 
 ## About
 This is my first full-stack AI project and a starting point in my journey towards AI product engineering.
+## Screenshots
+
+### Chatspace Home
+![Chatspace Home](screenshots/chatspace-home.png)
+
+### Chat Conversation
+![Chat Conversation](screenshots/chatspace-conversation.png)
